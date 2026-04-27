@@ -1,0 +1,17 @@
+# Core scientific
+numpy
+scipy
+pandas
+matplotlib
+gurobipy
+
+# Qiskit 
+qiskit
+qiskit-aer
+qiskit-ibm-runtime
+qiskit-optimization
+qiskit-algorithms
+
+# Annealing
+dimod
+openjij
